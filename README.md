@@ -19,7 +19,7 @@ Right now I'm a researcher at the University of Potsdam, running human–robot i
 - Statistics: R, mixed-effects models, experimental design
 - Web demos: React, TypeScript, Transformers.js
 
-MSc Cognitive Science. I speak English and German (B2), live in the Berlin area, and I'm open to roles in Berlin or remote.
+MSc Cognitive Science. I speak English and German (B1), live in the Berlin area, and I'm open to roles in Berlin or remote.
 
 ### Contact
 
