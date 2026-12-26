@@ -8,16 +8,19 @@ Right now I'm a researcher at the University of Potsdam, running human–robot i
 
 | Project | What it is |
 |---|---|
-| [Emotion in Dialogue](https://github.com/dioarooj/emotion-in-dialogue) · [demo](https://huggingface.co/spaces/Aro231/emotion-in-dialogue) | Does emotion recognition trained on social media work on conversation? I compare a TF-IDF baseline, fine-tuned DistilRoBERTa and a zero-shot LLM, with and without dialogue context. |
-| [Conversation Emotion Timeline](https://github.com/dioarooj/conversation-emotion-timeline) · [demo](https://huggingface.co/spaces/Aro231/conversation-emotion-timeline) | A tool for HRI user studies. Upload a session transcript and see how each speaker's emotions change over the conversation, then export the results as CSV. The Emotion in Dialogue model runs in the browser, so study data stays on your computer. |
-| [Empathy in LLMs](https://github.com/dioarooj/empathy-in-llms) | Do small open LLMs respond with empathy, and can an LLM judge tell? Three models, two system prompts, human listeners, plus tests of the judge for length bias and ceiling effects. |
+| [Emotion in Dialogue](https://github.com/dioarooj/emotion-in-dialogue) · [demo](https://huggingface.co/spaces/Aro231/emotion-in-dialogue) | Does emotion recognition trained on social media work on conversation? I compare TF-IDF, fine-tuned DistilRoBERTa, a zero-shot LLM and PyTorch models trained from scratch, including LoRA. One model runs as an API with Docker, CI, drift monitoring and A/B testing. There is also a time-series study of a published mood diary. |
+| [Empathy in LLMs](https://github.com/dioarooj/empathy-in-llms) | Do small open LLMs respond with empathy, and can an LLM judge tell? I test the judge against a model trained on human empathy ratings, then try retrieval (RAG) and an agent that critiques and revises its own replies. |
+| [Conversation Emotion Timeline](https://github.com/dioarooj/conversation-emotion-timeline) · [demo](https://huggingface.co/spaces/Aro231/conversation-emotion-timeline) | A tool for HRI user studies. Upload a session transcript and see how each speaker's emotions change over the conversation. The model runs in the browser. A Node.js and SQLite backend handles studies with many sessions, and a DuckDB pipeline tests and transforms the research data. |
+| [Emotion recognition on many devices](https://github.com/dioarooj/jax-parallel-training) | An emotion classifier trained with six parallel strategies in plain JAX, including tensor parallelism, ZeRO-1 and FSDP. Tests compare every strategy with single-device training. |
+| [OwnPosture](https://github.com/dioarooj/ownposture) · [demo](https://ownposture-arooj.netlify.app) | Webcam posture feedback that runs in the browser and stores no video. The decision logic is tested on simulated people. |
 
 ### What I work with
 
 - Research interests: dialogue systems, emotion and engagement recognition, evaluating large language models, NLP for mental health
-- ML and NLP: Python, PyTorch, Hugging Face Transformers, scikit-learn
-- Statistics: R, mixed-effects models, experimental design
-- Web demos: React, TypeScript, Transformers.js
+- ML and NLP: Python, PyTorch, JAX, Hugging Face Transformers, scikit-learn, LoRA, RAG
+- Backend and data: FastAPI, Node.js, SQL (DuckDB, SQLite), Docker, GitHub Actions
+- Statistics: R, mixed-effects models, experimental design, A/B testing, time series
+- Web: React, TypeScript, Transformers.js
 
 MSc Cognitive Science. I speak English and German (B1), live in the Berlin area, and I'm open to roles in Berlin or remote.
 
